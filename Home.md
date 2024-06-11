@@ -1,1 +1,7 @@
 Welcome to the Python-Intro wiki!
+
+https://chatgpt.com
+
+[Google Colab Tutorial for Beginners | Get Started with Google Colab](https://www.youtube.com/watch?v=RLYoEyIHL6A)
+
+[Learn Python in Less than 10 Minutes for Beginners (Fast & Easy)](https://www.youtube.com/watch?v=fWjsdhR3z3c)
