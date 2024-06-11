@@ -4,7 +4,7 @@ Welcome to the Python-Intro wiki!
 
 [Google Colab](https://colab.research.google.com)
 
-## Start Here
+### Start Here
 
 [Google Colab Tutorial for Beginners | Get Started with Google Colab](https://www.youtube.com/watch?v=RLYoEyIHL6A)
 
