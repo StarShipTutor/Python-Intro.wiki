@@ -12,5 +12,5 @@ Welcome to the Python-Intro wiki!
 ### Text Tutorial Sites
 
 * [W3Schools.com](https://www.w3schools.com/python/default.asp)
-* [Python Tutorial](https://www.tutorialspoint.com/python/index.htm)
-* [Python Tutorial | Learn Python Programming](https://www.geeksforgeeks.org/python-programming-language-tutorial/?ref=outindfooter)
+* [tutorialspoint.com](https://www.tutorialspoint.com/python/index.htm)
+* [geeksforgeeks.org](https://www.geeksforgeeks.org/python-programming-language-tutorial/?ref=outindfooter)
