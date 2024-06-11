@@ -1,6 +1,8 @@
 Welcome to the Python-Intro wiki!
 
-https://chatgpt.com
+[ChatGPT](https://chatgpt.com)
+
+[Google Colab](https://colab.research.google.com)
 
 ## Start Here
 
