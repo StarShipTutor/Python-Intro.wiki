@@ -1,8 +1,7 @@
 Welcome to the Python-Intro wiki!
 
-[ChatGPT](https://chatgpt.com)
-
-[Google Colab](https://colab.research.google.com)
+* ChatGPT - [Website](https://chatgpt.com)
+* Google Colab - [Website](https://colab.research.google.com)
 
 ### Start Here
 
@@ -14,6 +13,6 @@ Welcome to the Python-Intro wiki!
 
 ### Text Tutorial Sites
 
-* [W3Schools.com](https://www.w3schools.com/python/default.asp)
-* [tutorialspoint.com](https://www.tutorialspoint.com/python/index.htm)
-* [geeksforgeeks.org](https://www.geeksforgeeks.org/python-programming-language-tutorial/?ref=outindfooter)
+* W3Schools.com - [Website](https://www.w3schools.com/python/default.asp)
+* tutorialspoint.com - [Website](https://www.tutorialspoint.com/python/index.htm)
+* geeksforgeeks.org - [Website](https://www.geeksforgeeks.org/python-programming-language-tutorial/?ref=outindfooter)
