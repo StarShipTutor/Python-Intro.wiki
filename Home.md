@@ -6,8 +6,11 @@ Welcome to the Python-Intro wiki!
 
 ### Start Here
 
-* [Google Colab Tutorial for Beginners | Get Started with Google Colab](https://www.youtube.com/watch?v=RLYoEyIHL6A)
-* [Learn Python in Less than 10 Minutes for Beginners (Fast & Easy)](https://www.youtube.com/watch?v=fWjsdhR3z3c)
+* Google Colab Tutorial for Beginners - [Video](https://www.youtube.com/watch?v=RLYoEyIHL6A)
+* Python in Less than 10 Minutes - [Video](https://www.youtube.com/watch?v=fWjsdhR3z3c)
+* Python 10 Concepts - [Video](https://www.youtube.com/watch?v=Gx5qb1uHss4)
+* 39 Python Keywords Explained - [Video](https://www.youtube.com/watch?v=rKk8XPLysj8)
+* Python Full Course - [Video](https://www.youtube.com/watch?v=ix9cRaBkVe0)
 
 ### Text Tutorial Sites
 
