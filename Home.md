@@ -1,4 +1,4 @@
-Welcome to the Python-Intro wiki!
+Starship Tutor - Python Intro Wiki!
 
 * ChatGPT - [Website](https://chatgpt.com)
 * Google Colab - [Website](https://colab.research.google.com)
